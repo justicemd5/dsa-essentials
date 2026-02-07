@@ -1,0 +1,13 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python3",
+    "python.analysis.typeCheckingMode": "basic",
+    "editor.fontSize": 14,
+    "editor.tabSize": 4,
+    "editor.wordWrap": "on",
+    "editor.rulers": [80, 120],
+    "editor.formatOnSave": true,
+    "markdown.preview.fontSize": 14,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "terminal.integrated.scrollback": 10000
+}
